@@ -1,0 +1,6 @@
+vosk model : vosk-model-en-in-0.5
+download link : https://alphacephei.com/vosk/models/vosk-model-en-in%E2%80%910.5.zip
+
+
+freetts model : freetts‑1.2.2
+download link : https://sourceforge.net/projects/freetts/files/FreeTTS/FreeTTS%201.2.2/freetts%E2%80%911.2.2%E2%80%91bin.zip/download

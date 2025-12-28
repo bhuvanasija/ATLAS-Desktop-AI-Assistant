@@ -1,0 +1,138 @@
+/* ---------------------------------------------------
+   🌸 THEME 9 — PASTEL ANIME (Soft Candy Colors)
+   Cute gradients • soft glow • anime-style UI
+----------------------------------------------------- */
+
+/* ------------------ Global Fonts ------------------ */
+* {
+    -fx-font-size: 12pt;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ------------------ Background ------------------ */
+.root {
+    -fx-background-color: linear-gradient(to bottom right,
+            #ffeaff,    /* baby pink */
+            #f3e8ff,    /* pastel lavender */
+            #e0f2ff     /* soft sky blue */
+    );
+}
+
+/* Soft glow behind anime character */
+.image-view {
+    -fx-effect: dropshadow(gaussian, rgba(255,180,255,0.35), 40, 0.2, 0, 10);
+}
+
+/* ------------------ AI Response (Chat Output) ------------------ */
+.ai-text-area {
+    -fx-background-color: linear-gradient(to bottom,
+            #fff6ff,
+            #f3e2ff
+    );
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-width: 1px;
+    -fx-border-color: rgba(200,150,255,0.5);
+    -fx-padding: 14 18 14 18;
+
+    -fx-text-fill: #5b3a6d;
+    -fx-font-size: 14px;
+
+    -fx-effect: dropshadow(gaussian, rgba(170,120,255,0.25), 12, 0, 0, 0);
+}
+
+.ai-text-area:focused {
+    -fx-border-color: #d6aaff;
+    -fx-effect: dropshadow(gaussian, rgba(180,140,255,0.35), 15, 0.3, 0, 0);
+}
+
+/* Placeholder (thinking...) */
+.ai-text-area-placeholder {
+    -fx-background-color: linear-gradient(to bottom,
+            #fff6ff,
+            #f3e2ff
+    );
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-color: rgba(200,150,255,0.4);
+    -fx-border-width: 1px;
+    -fx-text-fill: rgba(120,80,140,0.5);
+    -fx-padding: 14 18 14 18;
+}
+
+/* ------------------ User Input Box ------------------ */
+.user-text-area {
+    -fx-background-color: linear-gradient(to bottom,
+            #fff7fa,
+            #f5e9ff
+    );
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+
+    -fx-border-width: 1px;
+    -fx-border-color: rgba(200,180,255,0.5);
+
+    -fx-text-fill: #5b3a6d;
+    -fx-font-size: 14px;
+
+    -fx-padding: 12 16 12 16;
+    -fx-effect: dropshadow(gaussian, rgba(160,120,255,0.18), 10, 0.15, 0, 0);
+}
+
+.user-text-area:focused {
+    -fx-border-color: #cba8ff;
+    -fx-effect: dropshadow(gaussian, rgba(150,110,255,0.35), 15, 0.3, 0, 0);
+}
+
+/* ------------------ Buttons (Round Anime Style) ------------------ */
+.round-button {
+    -fx-background-color: linear-gradient(to bottom right,
+            #ffeaff,
+            #ecd9ff
+    );
+    -fx-text-fill: #4d3450;
+
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+
+    -fx-min-width: 48px;
+    -fx-min-height: 48px;
+    -fx-max-width: 48px;
+    -fx-max-height: 48px;
+
+    -fx-border-color: rgba(200,150,255,0.7);
+    -fx-border-width: 1px;
+
+    -fx-effect: dropshadow(gaussian, rgba(200,150,255,0.35), 8, 0.3, 0, 0);
+    -fx-cursor: hand;
+    -fx-padding: 0;
+    -fx-transition: all 0.25s ease;
+}
+
+/* Hover - stronger glow */
+.round-button:hover {
+    -fx-background-color: linear-gradient(to bottom right,
+            #f7d9ff,
+            #e3c7ff
+    );
+    -fx-effect: dropshadow(gaussian, rgba(220,150,255,0.45), 14, 0.4, 0, 0);
+}
+
+/* Click */
+.round-button:pressed {
+    -fx-background-color: linear-gradient(to bottom right,
+            #eac3ff,
+            #d9b3ff
+    );
+    -fx-effect: dropshadow(gaussian, rgba(130,90,255,0.25), 6, 0.2, 0, 0);
+}
+
+/* ------------------ Scrollbars ------------------ */
+.scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(190,150,255,0.6);
+    -fx-background-radius: 12;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: rgba(250,220,255,0.4);
+}

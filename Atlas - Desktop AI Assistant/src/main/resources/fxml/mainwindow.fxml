@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane
+        prefHeight="600.0" prefWidth="700.0"
+        stylesheets="@/css/main.css"
+        xmlns="http://javafx.com/javafx/23.0.1"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="com.genuinecoder.aiassistant.gui.MainApplicationController">
+
+    <!-- Center Section -->
+    <center>
+        <VBox spacing="10" alignment="TOP_CENTER" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <!-- AI Response TextArea -->
+            <TextArea fx:id="aiResponseArea"
+                      editable="false"
+                      wrapText="true"
+                      prefHeight="280"
+                      prefWidth="580"
+                      styleClass="ai-text-area"/>
+
+            <!-- Anime Character -->
+            <ImageView fx:id="imageView"
+                       fitHeight="450"
+                       fitWidth="700"
+                       pickOnBounds="true"
+                       preserveRatio="true"
+                       VBox.vgrow="NEVER" />
+
+        </VBox>
+    </center>
+
+    <!-- Bottom Section -->
+    <bottom>
+        <HBox spacing="12"
+              alignment="CENTER"
+              BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <children>
+                <!-- User Text Input -->
+                <TextArea fx:id="textAreaInput"
+                          prefHeight="40.0"
+                          prefWidth="300.0"
+                          wrapText="true"
+                          promptText="How can I help you?"
+                          HBox.hgrow="ALWAYS"
+                          styleClass="user-text-area"/>
+
+                <!-- Mic Button -->
+                <Button fx:id="listenButton" styleClass="round-button">
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2m-microphone" iconSize="18"/>
+                    </graphic>
+                </Button>
+
+                <!-- Speaker Button -->
+                <Button fx:id="speakButton" styleClass="round-button">
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2v-volume-high" iconSize="18"/>
+                    </graphic>
+                </Button>
+
+                <!-- New Chat Button -->
+                <Button fx:id="newChatButton"
+                        onAction="#handleNewChatAction"
+                        styleClass="round-button">
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2p-plus" iconSize="20"/>
+                    </graphic>
+                </Button>
+
+                <!-- Send Button -->
+                <Button fx:id="sendButton"
+                        onAction="#handleButtonSendAction"
+                        styleClass="round-button">
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2s-send" iconSize="18"/>
+                    </graphic>
+                </Button>
+            </children>
+        </HBox>
+    </bottom>
+</BorderPane>
